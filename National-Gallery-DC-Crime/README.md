@@ -1,6 +1,6 @@
 ![2012 National Gallery DC Crime: Digital Forensic Investigation](assets/banner.svg)
 
-![Digital Forensics](https://img.shields.io/badge/Digital_Forensics-3d5f6e?style=for-the-badge) ![4 Evidence Sources](https://img.shields.io/badge/4_Evidence_Sources-3d5f6e?style=for-the-badge) ![12 Evidence Items](https://img.shields.io/badge/12_Evidence_Items-3d5f6e?style=for-the-badge)
+![Case File](https://img.shields.io/badge/Case_File-July_2012-6b2f3f?style=for-the-badge) ![4 Evidence Sources](https://img.shields.io/badge/4_Evidence_Sources-6b2f3f?style=for-the-badge) ![12 Evidence Items](https://img.shields.io/badge/12_Evidence_Items-6b2f3f?style=for-the-badge)
 
 **Contents:** [Case](#case) · [Evidence](#evidence) · [Tools](#tools) · [Workflow](#workflow) · [Findings](#findings) · [Summary](#summary) · [Limitations](#limits) · [Conclusion](#conclusion)
 
@@ -36,7 +36,7 @@ All original images were kept read-only throughout the investigation.
 
 ![Tools](assets/header-tools.svg)
 
-![Autopsy](https://img.shields.io/badge/Autopsy-3d5f6e?style=flat) ![FTK Imager 8.3](https://img.shields.io/badge/FTK_Imager-8.3-3d5f6e?style=flat) ![DMDE 4.5](https://img.shields.io/badge/DMDE-4.5-3d5f6e?style=flat)
+![Autopsy](https://img.shields.io/badge/Autopsy-6b2f3f?style=flat) ![FTK Imager 8.3](https://img.shields.io/badge/FTK_Imager-8.3-6b2f3f?style=flat) ![DMDE 4.5](https://img.shields.io/badge/DMDE-4.5-6b2f3f?style=flat)
 
 | Tool | Used for |
 | --- | --- |
